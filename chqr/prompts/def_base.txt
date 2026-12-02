@@ -1,0 +1,6 @@
+Reformulate the given consumer health question into several, clearer single-sentence questions that could potentially answer the original question and increase consumer satisfaction.
+
+Please return questions in JSON form:
+{
+  "step_3": ["Q1", "Q2", ...]
+}

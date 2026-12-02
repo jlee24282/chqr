@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper for the component you use (see README)."
+title: "CHQR: Consumer Health Question Reformulation"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Lee
+    given-names: Jooyeon
+    affiliation: George Mason University
+preferred-citation:
+  type: conference-paper
+  title: "The Critical Role of User Knowledge Level in Consumer Health Question Reformulation"
+  authors:
+    - family-names: Lee
+      given-names: Jooyeon
+    - family-names: Pham
+      given-names: Luan Huy
+    - family-names: Uzuner
+      given-names: "Özlem"
+  collection-title: "Proceedings of the 2026 8th International Conference on Natural Language Processing (ICNLP)"
+  publisher:
+    name: IEEE
+  year: 2026
+  start: 42
+  end: 51
+references:
+  - type: conference-paper
+    title: "Enhancing Consumer Health Question Reformulation: Chain-of-Thought Prompting Integrating Focus, Type, and User Knowledge Level"
+    authors:
+      - family-names: Lee
+        given-names: Jooyeon
+      - family-names: Pham
+        given-names: Luan Huy
+      - family-names: Uzuner
+        given-names: "Özlem"
+    collection-title: "Proceedings of the First Workshop on Patient-Oriented Language Processing (CL4Health) @ LREC-COLING 2024"
+    publisher:
+      name: ELRA and ICCL
+    year: 2024
+    start: 220
+    end: 228
+    url: "https://aclanthology.org/2024.cl4health-1.27/"
+  - type: conference-paper
+    title: "Useful to Whom? A Persona-Driven Evaluation of Knowledge-Adapted Health Question Reformulation via LLM Simulation"
+    authors:
+      - family-names: Lee
+        given-names: Jooyeon
+      - family-names: Pham
+        given-names: Luan Huy
+      - family-names: Uzuner
+        given-names: "Özlem"
+    collection-title: "Proceedings of the Third Workshop on Patient-Oriented Language Processing (CL4Health) @ LREC 2026"
+    publisher:
+      name: ELRA Language Resources Association
+    year: 2026
+    start: 281
+    end: 295
+    doi: "10.63317/2gh4zdzvdgft"
+    url: "https://aclanthology.org/2026.cl4health-1.25/"

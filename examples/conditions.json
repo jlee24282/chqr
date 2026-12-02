@@ -1,0 +1,8 @@
+{
+  "ssm": "../outputs/generation/ssm_run1.csv",
+  "def_base": "../outputs/generation/def_base_run1.csv",
+  "decomp_base": "../outputs/generation/decomp_base_run1.csv",
+  "ssm_no_ukl": "../outputs/generation/ssm_no_ukl_run1.csv",
+  "ssm_always_low": "../outputs/generation/ssm_always_low_run1.csv",
+  "Gold": "../outputs/generation/ssm_run1.csv"
+}
