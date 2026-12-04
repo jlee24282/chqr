@@ -1,8 +1,12 @@
-# Pre-registrations
+# Pre-specification documents
 
 Each file was written before the experiment it describes was run. It fixes the outcome
 measure, the test and the decision rule in advance, and the result is appended below the
 original text without changing it.
+
+A note on wording: the files call themselves "pre-registration" or "PREREG", and this folder
+keeps that name. They were not deposited with an external registry, so the dissertation calls
+them pre-specification documents. The files are left as they were written.
 
 The files label the planned comparisons H1 to H3b. They map to the research questions of the
 dissertation as follows; the decision rules are the ones reported there.

@@ -112,11 +112,12 @@ parsed case page in the archived copy.
 
 The generated reformulation sets and per-question scores are not part of this release.
 
-## Pre-registrations
+## Pre-specification documents
 
-The planned analyses of the dissertation were pre-registered; the files, with their results
-appended, are in `preregistration/`, together with the mapping from their H1 to H3b labels to
-the research questions.
+The planned analyses of the dissertation were pre-specified: each was written down, with its
+outcome measure, test and decision rule, before the experiment was run. The files, with their
+results appended, are in `preregistration/` (the folder keeps its original name), together with
+the mapping from their H1 to H3b labels to the research questions.
 
 ## Notes on reproducibility
 
