@@ -84,10 +84,39 @@ Tests that need no key or model download: `pytest tests`.
 ## Data
 
 The GARD benchmark (consumer questions to the Genetic and Rare Diseases Information Center
-paired with the reformulated questions its information specialists wrote) is not
-redistributed here; its construction is described in Lee et al. (2024).
+paired with the reformulated questions its information specialists wrote) is **not
+redistributed here**. The pages were written in reply to individual consumers and are no
+longer published on the GARD website, so this repository releases only what is needed to
+rebuild the material from the public archive:
+
+1. Download the archived `en-nih_rarediseases` module from Internet-in-a-Box and unpack it.
+   The host disallows automated access in `robots.txt`; do not crawl it.
+2. Parse the case pages:
+   ```bash
+   pip install beautifulsoup4 lxml
+   python scripts/gard_archive.py extract <unpacked_dir> --out data/gard_cases.jsonl
+   ```
+   Each line holds one case: the consumer's question, the specialist's list of reformulated
+   questions, and the answer section written under each. A page is kept only if it carries
+   the boilerplate that introduces a reformulation list and lists at least two questions.
+   `data/` is git-ignored.
+3. Convert the cases to the `question` / `reference` columns the pipeline expects.
+
+What can be rebuilt this way is bounded by the archive. The benchmark was assembled in Lee
+et al. (2024); a later re-parse of the archive recovered 885 reformulation cases, and 251 of
+the 273 test questions matched a recovered page. The remaining 22 test questions have no
+parsed case page in the archived copy.
+
 `examples/questions.csv` contains three **synthetic** questions in the same format
-(`question`, `reference`) so the pipeline can be run end to end.
+(`question`, `reference`) so the pipeline can be run end to end without any GARD text.
+
+The generated reformulation sets and per-question scores are not part of this release.
+
+## Pre-registrations
+
+The planned analyses of the dissertation were pre-registered; the files, with their results
+appended, are in `preregistration/`, together with the mapping from their H1 to H3b labels to
+the research questions.
 
 ## Notes on reproducibility
 
