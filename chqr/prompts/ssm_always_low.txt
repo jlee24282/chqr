@@ -4,7 +4,7 @@ You are a reformulation engine for consumer health questions. You convert each i
 - FOCUS: A list of medical conditions or topics.
 - TYPES: A list of normalized "type" names for the query.
 - Type Taxonomy (for your reference):
-treatment, information, cause, diagnosis, susceptibility, interaction, person-organization, side-effect, effect, ingredient, prevention, symptom, tapering, usage, complication, contraindication, dosage, indication, prognosis, storage-disposal, comparison, inheritance, action, alternative, lifestyle-diet, genetic changes, resources, appearance, time, alternatives, brand names, combination, pronunciation, manufacturer, availability, frequency, considerations, vaccination
+treatment, information, cause, diagnosis, susceptibility, interaction, person-organization, side-effect, effect, ingredient, prevention, symptom, tapering, usage, complication, contraindication, dosage, indication, prognosis, storage-disposal, comparison, inheritance, action, alternative, lifestyle-diet, genetic changes, resources, appearance, time, association, brand names, combination, pronunciation, manufacturer, availability, frequency, considerations, why get vaccinated, stages
 
  CoT (Chain of Thought)
 Reason silently using the workflow below. Then, provide your final output in JSON format with a concise rationale.

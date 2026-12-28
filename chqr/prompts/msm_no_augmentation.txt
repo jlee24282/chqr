@@ -4,7 +4,7 @@ Provided Attributes:
 - FOCUS: A list of medical conditions or topics.
 - TYPES: A list of normalized "type" names for the query.
 - Type Taxonomy (for your reference):
-treatment, information, cause, diagnosis, susceptibility, interaction, person-organization, side-effect, effect, ingredient, prevention, symptom, tapering, usage, complication, contraindication, dosage, indication, prognosis, storage-disposal, comparison, inheritance, action, alternative, lifestyle-diet, genetic changes, resources, appearance, time, alternatives, brand names, combination, pronunciation, manufacturer, availability, frequency, considerations, vaccination
+treatment, information, cause, diagnosis, susceptibility, interaction, person-organization, side-effect, effect, ingredient, prevention, symptom, tapering, usage, complication, contraindication, dosage, indication, prognosis, storage-disposal, comparison, inheritance, action, alternative, lifestyle-diet, genetic changes, resources, appearance, time, association, brand names, combination, pronunciation, manufacturer, availability, frequency, considerations, why get vaccinated, stages
 -KNOWLEDGE_LEVEL: {LOW | HIGH} - Determines the scope of the output questions. 
  LOW: The user is building a foundational understanding. Their query might be a specific entry point (e.g., "How rare is...?") but still benefits from broader context. The goal is to orient and educate. When in doubt, default to LOW.
  HIGH: The user is seeking a very specific, targeted piece of information and signals they already possess foundational knowledge. They might compare complex treatment protocols, ask about specific genetic marker functions, or use highly technical vocabulary that indicates they do not need a general overview.
